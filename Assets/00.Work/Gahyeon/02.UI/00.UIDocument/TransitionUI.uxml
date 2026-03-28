@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/00.Work/Gahyeon/02.UI/01.StyleSheet/TransitionUI.uss?fileID=7433441132597879392&amp;guid=05bb68d7724f7254f87de55c346dfe76&amp;type=3#TransitionUI" />
+    <ui:VisualElement name="Box" class="box hide" />
+    <ui:VisualElement name="Box" class="box hide" style="transition-delay: 0.5s;" />
+    <ui:VisualElement name="Box" class="box hide" style="transition-delay: 0.25s;" />
+    <ui:VisualElement name="Box" class="box hide" style="transition-delay: 0.125s;" />
+    <ui:VisualElement name="Box" class="box hide" style="transition-delay: 0.125s;" />
+    <ui:VisualElement name="Box" class="box hide" style="transition-delay: 0.325s;" />
+    <ui:VisualElement name="Box" class="box hide" style="transition-delay: 0.5s;" />
+</ui:UXML>

@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/00.Work/Gahyeon/02.UI/01.StyleSheet/CakeUI.uss?fileID=7433441132597879392&amp;guid=5550015c7f427fe4098e9cda3324c6bb&amp;type=3#CakeUI" />
+    <ui:VisualElement name="Container" style="flex-grow: 0; width: 7.5%; height: 75px; margin-top: 2.5%; flex-direction: row; margin-left: 1%;">
+        <ui:VisualElement name="CakeIcon" style="flex-grow: 3; -unity-background-scale-mode: scale-to-fit; background-image: url(&quot;project://database/Assets/00.Work/Gahyeon/04.Sprites/cake.png?fileID=21300000&amp;guid=4c326b5933b65b341a2e94886c8bb16c&amp;type=3#cake&quot;); margin-top: 5px; margin-right: 5px; margin-bottom: 5px; margin-left: 5px;" />
+        <ui:Label tabindex="-1" text="x 0" parse-escape-sequences="true" display-tooltip-when-elided="true" name="CakeCount" class="label" />
+    </ui:VisualElement>
+</ui:UXML>

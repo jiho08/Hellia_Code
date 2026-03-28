@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52864e6c0a967764e8225eda33d3d065, type: 3}
+  m_Name: PlayerFSM
+  m_EditorClassIdentifier: 
+  states:
+  - {fileID: 11400000, guid: f3158aa4c8b49e544802b0c2a5490365, type: 2}
+  - {fileID: 11400000, guid: 766c96e07089e354fbb3d8b67507e728, type: 2}
+  - {fileID: 11400000, guid: 82d5bae9ecc507f4283cc2ad65802d4c, type: 2}
+  - {fileID: 11400000, guid: 09f6edd33cbd0ce4db46bd32db18ceb7, type: 2}
+  - {fileID: 11400000, guid: f717f8f823f06ee418ef02630037c4a9, type: 2}
+  - {fileID: 11400000, guid: d5c71c22ac292dc4c90dc332c4c4c0bb, type: 2}
+  - {fileID: 11400000, guid: f04fb8c281e15f340bdbb4ed6fa120fc, type: 2}
+  - {fileID: 11400000, guid: ab591b5f406124d46af49f01a4af9e22, type: 2}
+  - {fileID: 11400000, guid: 1f2049dfc97d5934cb56a74c96ea7b1f, type: 2}

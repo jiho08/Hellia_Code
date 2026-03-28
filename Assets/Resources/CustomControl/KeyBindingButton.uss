@@ -1,0 +1,32 @@
+.key-name {
+    font-size: 32px;
+    -unity-font-definition: url("project://database/Assets/00.Work/Gahyeon/03.Font/DOSIyagiBoldface.asset?fileID=11400000&guid=00ab4d28c2e99e643a8af7890c86e192&type=2#DOSIyagiBoldface");
+    color: rgb(238, 183, 107);
+    -unity-text-align: middle-center;
+}
+
+.key-button {
+    -unity-font-definition: url("project://database/Assets/00.Work/Gahyeon/03.Font/DOSIyagiBoldface.asset?fileID=11400000&guid=00ab4d28c2e99e643a8af7890c86e192&type=2#DOSIyagiBoldface");
+    font-size: 32px;
+    color: rgb(226, 112, 58);
+    background-color: rgba(0, 0, 0, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    transition-duration: 0.5s;
+    transition-timing-function: ease-out-cubic;
+    width: 200px;
+    -unity-text-align: middle-center;
+    background-image: url("project://database/Assets/00.Work/Gahyeon/04.Sprites/qeqweqwewq.png?fileID=1856799787&guid=40007641d6c72954080a13b66dd84814&type=3#qeqweqwewq_0");
+    -unity-background-image-tint-color: rgba(255, 255, 255, 0);
+}
+
+.key-button:focus {
+    color: rgb(49, 11, 11);
+    -unity-background-image-tint-color: rgb(238, 183, 107);
+}
+
+.key-button:hover {
+    font-size: 36px;
+}

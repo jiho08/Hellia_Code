@@ -1,0 +1,52 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/00.Work/Gahyeon/02.UI/01.StyleSheet/SettingUI.uss?fileID=7433441132597879392&amp;guid=00c39d9dd833beb4e9afc3f2f0f1a72c&amp;type=3#SettingUI" />
+    <Style src="project://database/Assets/00.Work/Gahyeon/02.UI/01.StyleSheet/CustomControl.uss?fileID=7433441132597879392&amp;guid=935969f3ca720a7469c90965279e81ba&amp;type=3#CustomControl" />
+    <Style src="project://database/Assets/00.Work/Gahyeon/02.UI/01.StyleSheet/CustomScrollView.uss?fileID=7433441132597879392&amp;guid=e21c6b2336c4e254a8e46f037a661709&amp;type=3#CustomScrollView" />
+    <ui:VisualElement name="Container" class="container hide">
+        <ui:Label tabindex="-1" text="설정" parse-escape-sequences="true" display-tooltip-when-elided="true" name="SettingLabel" class="title label" style="font-size: 96px;" />
+        <ui:VisualElement name="Settings" style="flex-grow: 1; flex-direction: row;">
+            <ui:VisualElement name="SoundSettings" style="flex-grow: 1; flex-basis: 50%;">
+                <ui:Label tabindex="-1" text="오디오 " parse-escape-sequences="true" display-tooltip-when-elided="true" name="SoundLabel" class="label title" style="-unity-text-align: middle-left;" />
+                <ui:VisualElement name="Sliders" style="flex-grow: 1; justify-content: space-around;">
+                    <ui:SliderInt label="전체" high-value="100" show-input-field="true" name="MasterVolume" class="sound-slider" />
+                    <ui:SliderInt label="배경음" high-value="100" show-input-field="true" name="BackgroundMusic" class="sound-slider" />
+                    <ui:SliderInt label="효과음" high-value="100" show-input-field="true" name="SoundVolume" class="sound-slider" />
+                    <ui:SliderInt label="UI" high-value="100" show-input-field="true" name="UIVolume" class="sound-slider" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="Line" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/00.Work/Gahyeon/04.Sprites/Sprite-0001%201.png?fileID=21300000&amp;guid=9bdbf5d73c6e3f8409486bb3ab16affe&amp;type=3#Sprite-0001 1&quot;); width: 10px; -unity-background-image-tint-color: rgb(156, 61, 84); height: 75%; align-self: center;" />
+            <ui:VisualElement name="ControlSettomgs" style="flex-grow: 1; flex-basis: 50%;">
+                <ui:Label tabindex="-1" text="조작 " parse-escape-sequences="true" display-tooltip-when-elided="true" name="ControllLabel" class="label title" style="-unity-text-align: middle-right;" />
+                <ui:ScrollView name="ControlScrollview" class="custom-scroll" style="margin-top: 25px;">
+                    <ui:VisualElement name="ControllSetting" class="controller-container" style="flex-grow: 1;">
+                        <ui:VisualElement name="Label" class="label-container">
+                            <ui:VisualElement style="flex-grow: 0; background-image: url(&quot;project://database/Assets/00.Work/Gahyeon/04.Sprites/Sprite-0002.png?fileID=21300000&amp;guid=0cbff317eaa3bbc42b47861f82860f54&amp;type=3#Sprite-0002&quot;); height: 16px; width: 25%; -unity-background-image-tint-color: rgb(156, 61, 84);" />
+                            <ui:Label tabindex="-1" text="이동 " parse-escape-sequences="true" display-tooltip-when-elided="true" class="label title" style="font-size: 48px; -unity-text-align: middle-left;" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="DirectionKeys" style="flex-grow: 1; padding-right: 25px; padding-left: 25px;">
+                            <KeyBindingButton name="UpKey" keyBinding="위 " />
+                            <KeyBindingButton name="DownKey" keyBinding="아래 " keyType="MoveDown" />
+                            <KeyBindingButton name="LeftKey" keyBinding="왼쪽 " keyType="MoveLeft" />
+                            <KeyBindingButton name="RightKey" keyBinding="오른쪽 " keyType="MoveRight" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="Label" class="label-container" style="flex-grow: 1; justify-content: flex-start;">
+                            <ui:Label tabindex="-1" text="능력 " parse-escape-sequences="true" display-tooltip-when-elided="true" class="label title" style="font-size: 48px; -unity-text-align: middle-right;" />
+                            <ui:VisualElement style="width: 25%; height: 16px; background-image: url(&quot;project://database/Assets/00.Work/Gahyeon/04.Sprites/Sprite-0003.png?fileID=21300000&amp;guid=ebb8960f4aeda0c4ab2a1849993d8e4a&amp;type=3#Sprite-0003&quot;); -unity-background-image-tint-color: rgb(156, 61, 84);" />
+                        </ui:VisualElement>
+                        <ui:VisualElement name="SkillKeys" style="flex-grow: 1; padding-right: 25px; padding-left: 25px;">
+                            <KeyBindingButton name="JumpKey" keyBinding="점프 " keyType="Jump" />
+                            <KeyBindingButton name="DashKey" keyBinding="대쉬 " keyType="Dash" />
+                            <KeyBindingButton name="ClimButton" keyBinding="벽 잡기" keyType="Climb" />
+                            <KeyBindingButton name="InteractionButton" keyType="Interact" keyBinding="상호작용" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:ScrollView>
+                <ui:VisualElement name="Hider" picking-mode="Ignore" style="flex-grow: 1; position: absolute; width: 100%; height: 100%; top: 4px; left: 11px;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="ConfirmAndCancel" style="flex-direction: row; justify-content: flex-end; flex-basis: 50px; align-items: center; margin-top: 50px;">
+            <ui:Button text="취소" parse-escape-sequences="true" display-tooltip-when-elided="true" name="CancelButton" class="button" />
+            <ui:Button text="확인" parse-escape-sequences="true" display-tooltip-when-elided="true" name="ConfirmButton" class="button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

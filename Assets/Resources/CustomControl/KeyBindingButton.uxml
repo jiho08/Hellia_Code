@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Resources/CustomControl/KeyBindingButton.uss?fileID=7433441132597879392&amp;guid=5840cdf840426ae4da8475cbecb8c325&amp;type=3#KeyBindingButton" />
+    <ui:VisualElement name="ButtonContainer" style="flex-direction: row; justify-content: space-between; margin-top: 10px; margin-right: 10px; margin-bottom: 10px; margin-left: 10px; height: 75px;">
+        <ui:Label tabindex="-1" text="Label" parse-escape-sequences="true" display-tooltip-when-elided="true" name="KeyName" class="key-name" />
+        <ui:Button text="Space" parse-escape-sequences="true" display-tooltip-when-elided="true" name="KeyButton" class="key-button" style="-unity-text-align: middle-center;" />
+    </ui:VisualElement>
+</ui:UXML>

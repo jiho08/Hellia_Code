@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/00.Work/Gahyeon/02.UI/01.StyleSheet/ToastUI.uss?fileID=7433441132597879392&amp;guid=b038514a3fe37f64b80fd35e1eb4197f&amp;type=3#ToastUI" />
+    <ui:Label tabindex="-1" parse-escape-sequences="true" display-tooltip-when-elided="true" name="ToastLabel" picking-mode="Ignore" class="toast-label hide" />
+</ui:UXML>

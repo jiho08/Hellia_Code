@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/00.Work/Gahyeon/02.UI/01.StyleSheet/PasueMenuUI.uss?fileID=7433441132597879392&amp;guid=95f83807ed1e3ed41b8be373c8218946&amp;type=3#PasueMenuUI" />
+    <ui:VisualElement name="Container" class="container hide" style="background-color: rgba(49, 11, 11, 0.75);">
+        <ui:Label tabindex="-1" text="일시정지" parse-escape-sequences="true" display-tooltip-when-elided="true" name="PauseTitle" class="label title" style="font-size: 96px;" />
+        <ui:VisualElement name="ButtonContainer" style="flex-grow: 5; margin-top: 10%; justify-content: space-between;">
+            <ui:Button text="게임으로 돌아가기 " parse-escape-sequences="true" display-tooltip-when-elided="true" name="ResumeButton" class="button" />
+            <ui:Button text="다시 시도하기 " parse-escape-sequences="true" display-tooltip-when-elided="true" name="RetryButton" class="button" />
+            <ui:Button text="설정 " parse-escape-sequences="true" display-tooltip-when-elided="true" name="OptionButton" class="button" />
+            <ui:Button text="나가기" parse-escape-sequences="true" display-tooltip-when-elided="true" name="TitleButton" class="button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

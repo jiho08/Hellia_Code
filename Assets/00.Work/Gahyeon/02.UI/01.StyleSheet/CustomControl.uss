@@ -1,0 +1,31 @@
+.unity-base-slider__text-field {
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    flex-basis: 75px;
+}
+
+.unity-base-slider .unity-text-field__input {
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    background-color: rgb(49, 11, 11);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
+
+.unity-base-slider .unity-text-field__input .unity-text-element {
+}
+
+.unity-base-slider {
+    transition-timing-function: ease-out-back;
+    transition-duration: 0.5s;
+}
+
+.unity-base-field:focus:enabled > .unity-base-field__label {
+    color: rgb(238, 183, 107);
+}

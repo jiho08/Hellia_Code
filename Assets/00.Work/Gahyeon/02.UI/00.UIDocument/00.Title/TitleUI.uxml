@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/00.Work/Gahyeon/02.UI/01.StyleSheet/TitleUI.uss?fileID=7433441132597879392&amp;guid=56196cae342d18c48b4bb241a79dc727&amp;type=3#TitleUI" />
+    <ui:VisualElement name="Container" class="container wide hide">
+        <ui:VisualElement name="Title" class="title" />
+        <ui:Label tabindex="-1" text="아무 버튼이나 클릭하세요 " parse-escape-sequences="true" display-tooltip-when-elided="true" name="ClickToStart" class="label" />
+        <ui:VisualElement name="Buttons" class="buttons hide">
+            <ui:Button text="내려가기" parse-escape-sequences="true" display-tooltip-when-elided="true" name="PlayButton" class="button" />
+            <ui:Button text="설정" parse-escape-sequences="true" display-tooltip-when-elided="true" name="OptionButton" class="button" />
+            <ui:Button text="나가기" parse-escape-sequences="true" display-tooltip-when-elided="true" name="QuitButton" class="button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/00.Work/Gahyeon/02.UI/01.StyleSheet/SandUI.uss?fileID=7433441132597879392&amp;guid=77709fa4d3cb27e45a36062325cb66b6&amp;type=3#SandUI" />
+    <ui:VisualElement name="Tiemr" style="flex-direction: row; justify-content: center; -unity-font-definition: url(&quot;project://database/Assets/00.Work/Gahyeon/03.Font/DOSIyagiBoldface.asset?fileID=11400000&amp;guid=00ab4d28c2e99e643a8af7890c86e192&amp;type=2#DOSIyagiBoldface&quot;);">
+        <ui:VisualElement />
+        <ui:Label tabindex="-1" text="Label" parse-escape-sequences="true" display-tooltip-when-elided="true" />
+    </ui:VisualElement>
+</ui:UXML>

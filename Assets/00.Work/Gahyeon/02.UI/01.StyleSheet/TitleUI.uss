@@ -1,0 +1,147 @@
+.button {
+    width: 50%;
+    -unity-font-definition: url("project://database/Assets/00.Work/Gahyeon/03.Font/DOSIyagiBoldface.asset?fileID=11400000&guid=00ab4d28c2e99e643a8af7890c86e192&type=2#DOSIyagiBoldface");
+    font-size: 48px;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    margin-top: 1%;
+    margin-right: 1%;
+    margin-bottom: 1%;
+    margin-left: 1%;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    -unity-text-align: middle-left;
+    transition-timing-function: ease-out-back;
+    transition-duration: 0.5s;
+    color: rgb(238, 183, 107);
+    left: 0;
+    -unity-font-style: bold;
+    -unity-background-image-tint-color: rgba(156, 61, 84, 0);
+    background-image: url("project://database/Assets/00.Work/Gahyeon/04.Sprites/qeqweqwewq.png?fileID=1486572362&guid=40007641d6c72954080a13b66dd84814&type=3#qeqweqwewq");
+    background-color: rgba(0, 0, 0, 0);
+    height: 25%;
+}
+
+.button:hover {
+    font-size: 64px;
+    color: rgb(156, 61, 84);
+    padding-top: 1%;
+    padding-right: 1%;
+    padding-bottom: 1%;
+    padding-left: 2%;
+    left: 1%;
+    width: 75%;
+    rotate: 2.5deg;
+    -unity-background-image-tint-color: rgb(238, 183, 107);
+}
+
+.button.clicked {
+    transition-timing-function: ease-in-out-back;
+    transition-duration: 0.5s;
+    rotate: -90deg;
+    left: -40%;
+    width: 25%;
+    flex-grow: 0;
+    -unity-background-image-tint-color: rgba(255, 255, 255, 0);
+}
+
+.title {
+    width: 100%;
+    margin-top: 2.5%;
+    margin-right: 2.5%;
+    margin-bottom: 2.5%;
+    margin-left: 2.5%;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("project://database/Assets/00.Work/Gahyeon/04.Sprites/logo%201.png?fileID=21300000&guid=62bc8d14d1f7f674e9c668b2dae91426&type=3#logo 1");
+    -unity-background-image-tint-color: rgb(255, 255, 255);
+    -unity-background-scale-mode: scale-to-fit;
+    transition-timing-function: ease-out-circ;
+    transition-duration: 1s;
+    flex-grow: 5;
+}
+
+.title.hide {
+    opacity: 0;
+}
+
+.buttons {
+    width: 100%;
+    transition-timing-function: ease-out-cubic;
+    transition-duration: 1s;
+    flex-grow: 3;
+    height: 28%;
+    transition-delay: 0.5s;
+    margin-left: 5%;
+    justify-content: center;
+}
+
+.buttons.hide {
+    flex-grow: 0;
+    height: 0;
+}
+
+.container {
+    flex-grow: 1;
+    align-self: flex-start;
+    align-items: flex-start;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    padding-right: 10%;
+    padding-left: 2.5%;
+    width: 1150px;
+    justify-content: space-around;
+    transition-timing-function: ease-out-back;
+    transition-duration: 2s;
+    opacity: 1;
+    background-image: url("project://database/Assets/00.Work/Gahyeon/04.Sprites/ojjo.png?fileID=21300000&guid=e118e0e3f9e674d4094f06d67caa1897&type=3#ojjo");
+    -unity-background-image-tint-color: rgba(49, 11, 11, 0.75);
+}
+
+.container.wide {
+    width: 1150px;
+    opacity: 1;
+    padding-right: 150px;
+}
+
+.container.hide {
+    opacity: 0;
+}
+
+.label {
+    -unity-font-definition: url("project://database/Assets/00.Work/Gahyeon/03.Font/Ycomputer%20SDF.asset?fileID=11400000&guid=c66b3a91d0cb04a44a06b9cf7c1b6dd4&type=2#Ycomputer SDF");
+    font-size: 32px;
+    -unity-text-align: middle-center;
+    width: 100%;
+    color: rgb(238, 183, 107);
+    opacity: 1;
+    transition-timing-function: ease-in-cubic;
+    transition-duration: 0.5s;
+    margin-top: 4px;
+    margin-right: 4px;
+    margin-bottom: 2px;
+    margin-left: 2px;
+    padding-left: 1px;
+    padding-right: 2px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    height: 5%;
+}
+
+.label.hide {
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    height: 0;
+    overflow: hidden;
+    opacity: 0;
+    font-size: 1px;
+}

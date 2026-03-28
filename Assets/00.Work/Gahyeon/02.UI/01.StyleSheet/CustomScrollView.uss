@@ -1,0 +1,59 @@
+.custom-scroll {
+}
+
+.custom-scroll .unity-scroller__low-button {
+    background-color: rgba(0, 0, 0, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    -unity-background-image-tint-color: rgb(238, 183, 107);
+    background-image: url("project://database/Assets/00.Work/Gahyeon/04.Sprites/aasd%201.png?fileID=-693048092&guid=69c76e2d082d1774093870c32a2bcbfe&type=3#aasd 1_0");
+    -unity-background-scale-mode: scale-to-fit;
+    padding-top: 26px;
+    padding-right: 26px;
+    padding-bottom: 26px;
+    padding-left: 26px;
+    align-self: center;
+    top: -25px;
+}
+
+.custom-scroll .unity-scroller__high-button {
+    background-color: rgba(0, 0, 0, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    -unity-background-image-tint-color: rgb(238, 183, 107);
+    background-image: url("project://database/Assets/00.Work/Gahyeon/04.Sprites/aasd%201.png?fileID=-1847479387&guid=69c76e2d082d1774093870c32a2bcbfe&type=3#aasd 1_1");
+    -unity-background-scale-mode: scale-to-fit;
+    padding-top: 26px;
+    padding-right: 26px;
+    padding-bottom: 26px;
+    padding-left: 26px;
+    align-self: center;
+    bottom: -25px;
+}
+
+.custom-scroll #unity-tracker {
+    background-color: rgba(0, 0, 0, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    background-image: url("project://database/Assets/00.Work/Gahyeon/04.Sprites/aasd%201.png?fileID=-2034884753&guid=69c76e2d082d1774093870c32a2bcbfe&type=3#aasd 1_2");
+    -unity-background-image-tint-color: rgb(226, 112, 58);
+    width: 10px;
+    left: 7px;
+}
+
+.custom-scroll #unity-dragger {
+    background-color: rgb(49, 11, 11);
+    background-image: url("project://database/Assets/00.Work/Gahyeon/04.Sprites/aasd%201.png?fileID=-2145004446&guid=69c76e2d082d1774093870c32a2bcbfe&type=3#aasd 1_3");
+    -unity-background-image-tint-color: rgb(238, 183, 107);
+    opacity: 1;
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+}

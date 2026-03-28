@@ -1,0 +1,831 @@
+fileFormatVersion: 2
+guid: 9b6328d08a334d344ab0e08e83de7723
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 19
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationDetail: -1
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  previousAsepriteImporterSettings:
+    fileImportMode: 1
+    importHiddenLayers: 0
+    layerImportMode: 1
+    defaultPivotSpace: 0
+    defaultPivotAlignment: 7
+    customPivotPosition: {x: 0.5, y: 0.5}
+    mosaicPadding: 4
+    spritePadding: 0
+    generateModelPrefab: 1
+    generateAnimationClips: 1
+    addSortingGroup: 1
+    addShadowCasters: 0
+  asepriteImporterSettings:
+    fileImportMode: 1
+    importHiddenLayers: 0
+    layerImportMode: 1
+    defaultPivotSpace: 0
+    defaultPivotAlignment: 7
+    customPivotPosition: {x: 0.5, y: 0.5}
+    mosaicPadding: 4
+    spritePadding: 0
+    generateModelPrefab: 1
+    generateAnimationClips: 1
+    addSortingGroup: 1
+    addShadowCasters: 0
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 638689549280347606
+  textureAssetName: 
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+  animatedSpriteImportData:
+  - name: Player Die_Frame_0
+    originalName: 
+    pivot: {x: 0.4583333, y: -0.7058824}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 92
+      y: 44
+      width: 12
+      height: 17
+    spriteID: 1ecf310565176f145a7b3df0a99aa764
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 92, y: 44}
+  - name: Player Die_Frame_1
+    originalName: 
+    pivot: {x: 0.45, y: -1.0769231}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 92
+      y: 69
+      width: 10
+      height: 13
+    spriteID: fc6924383532b82429eb43aa2006fc71
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 92, y: 69}
+  - name: Player Die_Frame_2
+    originalName: 
+    pivot: {x: 0.43750006, y: -1.5999999}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 92
+      y: 108
+      width: 8
+      height: 10
+    spriteID: 093cd079a44b60c47b78c3fe4f6e13d1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 92, y: 108}
+  - name: Player Die_Frame_3
+    originalName: 
+    pivot: {x: 0.50000006, y: -2.5714285}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 53
+      y: 243
+      width: 7
+      height: 7
+    spriteID: 86c5a6239ccb132418c1b7623024506c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 53, y: 243}
+  - name: Player Die_Frame_4
+    originalName: 
+    pivot: {x: 0.50000006, y: -2.5714285}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 68
+      y: 243
+      width: 7
+      height: 7
+    spriteID: 28cb84e1d87d9b74ba5e7bfeba817f55
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 68, y: 243}
+  - name: Player Die_Frame_5
+    originalName: 
+    pivot: {x: 0.45, y: -1.5999999}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 92
+      y: 90
+      width: 10
+      height: 10
+    spriteID: 6f7e73e99e6d82c449614bd69a1cd5ad
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 92, y: 90}
+  - name: Player Die_Frame_6
+    originalName: 
+    pivot: {x: 0.46874997, y: -0.8125}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 234
+      width: 16
+      height: 16
+    spriteID: 1f0c4af19c7fda04bb9a91c705778f6d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 234}
+  - name: Player Die_Frame_7
+    originalName: 
+    pivot: {x: 0.4722222, y: -0.6666667}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 53
+      y: 217
+      width: 18
+      height: 18
+    spriteID: 8efb5c26209b24543948cebf408c5443
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 53, y: 217}
+  - name: Player Die_Frame_8
+    originalName: 
+    pivot: {x: 0.45238093, y: -0.47619048}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 53
+      y: 188
+      width: 21
+      height: 21
+    spriteID: e942bdb99a32bc646923df0f880d7afb
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 53, y: 188}
+  - name: Player Die_Frame_9
+    originalName: 
+    pivot: {x: 0.48076925, y: -0.32}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 95
+      y: 4
+      width: 26
+      height: 25
+    spriteID: 2ed8ba7261a8cf74cba9a19633541e3f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 95, y: 4}
+  - name: Player Die_Frame_10
+    originalName: 
+    pivot: {x: 0.4833333, y: -0.20689656}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 53
+      y: 122
+      width: 30
+      height: 29
+    spriteID: d96985a331166b149951c00d64c04525
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 53, y: 122}
+  - name: Player Die_Frame_11
+    originalName: 
+    pivot: {x: 0.5, y: -0.16129033}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 53
+      y: 44
+      width: 31
+      height: 31
+    spriteID: 9d2f9064e382d4f4c8cc7193d63387ac
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 53, y: 44}
+  - name: Player Die_Frame_12
+    originalName: 
+    pivot: {x: 0.55, y: -0.1935484}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 53
+      y: 83
+      width: 30
+      height: 31
+    spriteID: 6344b3afa16320348829ee87732e0594
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 53, y: 83}
+  - name: Player Die_Frame_13
+    originalName: 
+    pivot: {x: 0.5147059, y: -0.21875}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 53
+      y: 4
+      width: 34
+      height: 32
+    spriteID: a2facba5a1924344bb4d8cf47a42ea20
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 53, y: 4}
+  - name: Player Die_Frame_14
+    originalName: 
+    pivot: {x: 0.47435898, y: -0.078947365}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 101
+      width: 39
+      height: 38
+    spriteID: 38c6e4ebc6d6fc9418cdcac70f46065a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 101}
+  - name: Player Die_Frame_15
+    originalName: 
+    pivot: {x: 0.46052632, y: -0.024999999}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 53
+      width: 38
+      height: 40
+    spriteID: 260b862c790f36549aa1b3a0fe4bf346
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 53}
+  - name: Player Die_Frame_16
+    originalName: 
+    pivot: {x: 0.4868421, y: -0.027027028}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 147
+      width: 38
+      height: 37
+    spriteID: 749dec7242cd8074487ba66a0f4adfca
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 147}
+  - name: Player Die_Frame_17
+    originalName: 
+    pivot: {x: 0.49999997, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 41
+      height: 41
+    spriteID: 5a21b3769bfe22142ac7ffdb6eae2a99
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4}
+  - name: Player Die_Frame_18
+    originalName: 
+    pivot: {x: 0.44285712, y: -0.1764706}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 192
+      width: 35
+      height: 34
+    spriteID: 933d5630feaaf8045b1ba2852c87afbe
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 192}
+  - name: Player Die_Frame_19
+    originalName: 
+    pivot: {x: 0.5, y: -0.3809524}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 53
+      y: 159
+      width: 23
+      height: 21
+    spriteID: 6da28989b702db649b4d5c452bb94d0c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 53, y: 159}
+  - name: Player Die_Frame_20
+    originalName: 
+    pivot: {x: 0.36666664, y: -0.68750006}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 28
+      y: 234
+      width: 15
+      height: 16
+    spriteID: e04c9f0d4a33f704982ed1fcf0af6214
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 28, y: 234}
+  - name: Player Die_Frame_21
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 83
+      y: 243
+      width: 0
+      height: 0
+    spriteID: fbe776fb41a86254c89c43f5d3b408d6
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 42, y: 202}
+  - name: Player Die_Frame_22
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 83
+      y: 251
+      width: 0
+      height: 0
+    spriteID: 0d8d55826b197cf4197f7776d9e47e0b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 42, y: 210}
+  spriteSheetImportData: []
+  asepriteLayers:
+  - layerIndex: 0
+    guid: 1116989595
+    name: Player Die
+    layerFlags: 0
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Player Die_Frame_0
+      frameIndex: 0
+      cellRect:
+        x: 16
+        y: 12
+        width: 12
+        height: 17
+      spriteId: 1ecf310565176f145a7b3df0a99aa764
+    - name: Player Die_Frame_1
+      frameIndex: 1
+      cellRect:
+        x: 17
+        y: 14
+        width: 10
+        height: 13
+      spriteId: fc6924383532b82429eb43aa2006fc71
+    - name: Player Die_Frame_2
+      frameIndex: 2
+      cellRect:
+        x: 18
+        y: 16
+        width: 8
+        height: 10
+      spriteId: 093cd079a44b60c47b78c3fe4f6e13d1
+    - name: Player Die_Frame_3
+      frameIndex: 3
+      cellRect:
+        x: 18
+        y: 18
+        width: 7
+        height: 7
+      spriteId: 86c5a6239ccb132418c1b7623024506c
+    - name: Player Die_Frame_4
+      frameIndex: 4
+      cellRect:
+        x: 18
+        y: 18
+        width: 7
+        height: 7
+      spriteId: 28cb84e1d87d9b74ba5e7bfeba817f55
+    - name: Player Die_Frame_5
+      frameIndex: 5
+      cellRect:
+        x: 17
+        y: 16
+        width: 10
+        height: 10
+      spriteId: 6f7e73e99e6d82c449614bd69a1cd5ad
+    - name: Player Die_Frame_6
+      frameIndex: 6
+      cellRect:
+        x: 14
+        y: 13
+        width: 16
+        height: 16
+      spriteId: 1f0c4af19c7fda04bb9a91c705778f6d
+    - name: Player Die_Frame_7
+      frameIndex: 7
+      cellRect:
+        x: 13
+        y: 12
+        width: 18
+        height: 18
+      spriteId: 8efb5c26209b24543948cebf408c5443
+    - name: Player Die_Frame_8
+      frameIndex: 8
+      cellRect:
+        x: 12
+        y: 10
+        width: 21
+        height: 21
+      spriteId: e942bdb99a32bc646923df0f880d7afb
+    - name: Player Die_Frame_9
+      frameIndex: 9
+      cellRect:
+        x: 9
+        y: 8
+        width: 26
+        height: 25
+      spriteId: 2ed8ba7261a8cf74cba9a19633541e3f
+    - name: Player Die_Frame_10
+      frameIndex: 10
+      cellRect:
+        x: 7
+        y: 6
+        width: 30
+        height: 29
+      spriteId: d96985a331166b149951c00d64c04525
+    - name: Player Die_Frame_11
+      frameIndex: 11
+      cellRect:
+        x: 6
+        y: 5
+        width: 31
+        height: 31
+      spriteId: 9d2f9064e382d4f4c8cc7193d63387ac
+    - name: Player Die_Frame_12
+      frameIndex: 12
+      cellRect:
+        x: 5
+        y: 6
+        width: 30
+        height: 31
+      spriteId: 6344b3afa16320348829ee87732e0594
+    - name: Player Die_Frame_13
+      frameIndex: 13
+      cellRect:
+        x: 4
+        y: 7
+        width: 34
+        height: 32
+      spriteId: a2facba5a1924344bb4d8cf47a42ea20
+    - name: Player Die_Frame_14
+      frameIndex: 14
+      cellRect:
+        x: 3
+        y: 3
+        width: 39
+        height: 38
+      spriteId: 38c6e4ebc6d6fc9418cdcac70f46065a
+    - name: Player Die_Frame_15
+      frameIndex: 15
+      cellRect:
+        x: 4
+        y: 1
+        width: 38
+        height: 40
+      spriteId: 260b862c790f36549aa1b3a0fe4bf346
+    - name: Player Die_Frame_16
+      frameIndex: 16
+      cellRect:
+        x: 3
+        y: 1
+        width: 38
+        height: 37
+      spriteId: 749dec7242cd8074487ba66a0f4adfca
+    - name: Player Die_Frame_17
+      frameIndex: 17
+      cellRect:
+        x: 1
+        y: 0
+        width: 41
+        height: 41
+      spriteId: 5a21b3769bfe22142ac7ffdb6eae2a99
+    - name: Player Die_Frame_18
+      frameIndex: 18
+      cellRect:
+        x: 6
+        y: 6
+        width: 35
+        height: 34
+      spriteId: 933d5630feaaf8045b1ba2852c87afbe
+    - name: Player Die_Frame_19
+      frameIndex: 19
+      cellRect:
+        x: 10
+        y: 8
+        width: 23
+        height: 21
+      spriteId: 6da28989b702db649b4d5c452bb94d0c
+    - name: Player Die_Frame_20
+      frameIndex: 20
+      cellRect:
+        x: 16
+        y: 11
+        width: 15
+        height: 16
+      spriteId: e04c9f0d4a33f704982ed1fcf0af6214
+    - name: Player Die_Frame_21
+      frameIndex: 21
+      cellRect:
+        x: 1
+        y: 0
+        width: 41
+        height: 41
+      spriteId: fbe776fb41a86254c89c43f5d3b408d6
+    - name: Player Die_Frame_22
+      frameIndex: 22
+      cellRect:
+        x: 1
+        y: 0
+        width: 41
+        height: 41
+      spriteId: 0d8d55826b197cf4197f7776d9e47e0b
+    linkedCells: []
+    parentIndex: -1
+  platformSettings:
+  - name: DefaultTexturePlatform
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  - name: Standalone
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  - name: Android
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  - name: iPhone
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  generatePhysicsShape: 0
+  secondarySpriteTextures: []
+  spritePackingTag: 
+  canvasSize: {x: 43, y: 42}

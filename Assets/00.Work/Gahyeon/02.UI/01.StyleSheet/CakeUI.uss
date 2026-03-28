@@ -1,0 +1,18 @@
+.label {
+    font-size: 32px;
+    -unity-font-definition: url("project://database/Assets/00.Work/Gahyeon/03.Font/DOSIyagiBoldface.asset?fileID=11400000&guid=00ab4d28c2e99e643a8af7890c86e192&type=2#DOSIyagiBoldface");
+    -unity-text-align: middle-left;
+    color: rgb(238, 183, 107);
+    width: 20%;
+    flex-grow: 1;
+    transition-timing-function: ease-out-back;
+    transition-duration: 0.25s;
+    top: 0;
+}
+
+.label.down {
+    top: 25px;
+    rotate: 12.5deg;
+    transition-duration: 0.25s;
+    transition-timing-function: ease-in-out-back;
+}

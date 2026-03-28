@@ -1,0 +1,24 @@
+.toast-label {
+    -unity-text-align: middle-center;
+    background-image: url("project://database/Assets/00.Work/Gahyeon/04.Sprites/grafsdadsa.png?fileID=21300000&guid=e3d59bf4126bc2a4e80d072a58981edd&type=3#grafsdadsa");
+    -unity-background-scale-mode: stretch-to-fill;
+    font-size: 48px;
+    align-self: center;
+    -unity-font-definition: url("project://database/Assets/00.Work/Gahyeon/03.Font/Ycomputer%20SDF.asset?fileID=11400000&guid=c66b3a91d0cb04a44a06b9cf7c1b6dd4&type=2#Ycomputer SDF");
+    color: rgb(156, 61, 84);
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right: 64px;
+    padding-left: 64px;
+    margin-top: 32px;
+    margin-left: 4px;
+    top: 0;
+    scale: 1 1;
+    transition-duration: 2s;
+    transition-timing-function: ease-in-out-back;
+}
+
+.toast-label.hide {
+    top: -128px;
+    scale: 0 1;
+}

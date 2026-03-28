@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8968083ca161b634fa0d14b7f51bc4dd, type: 3}
+  m_Name: GimmickSoundData
+  m_EditorClassIdentifier: 
+  WingCollect: {fileID: 8300000, guid: 944649ec0ac622244ad429b2a0b23064, type: 3}
+  WingUsing: {fileID: 8300000, guid: cd732052811403d41aefd65c037db94c, type: 3}
+  WeightCollision: {fileID: 8300000, guid: 60865ed1afbe64b6c8ba93c611861637, type: 3}
+  MirrorMove: {fileID: 8300000, guid: 9b8bea7fef0c6a144895eee73785ba10, type: 3}
+  MirrorInteract: {fileID: 8300000, guid: 5dfd5cfda349fc649a5c751afd0810d5, type: 3}
+  DashCharge: {fileID: 8300000, guid: d839166b6189aa44393e527bf92e58c6, type: 3}
+  SightDarken: {fileID: 8300000, guid: 13642900712bcf24eab00d1fb0fbc9ae, type: 3}
+  Tracking: {fileID: 8300000, guid: cd732052811403d41aefd65c037db94c, type: 3}
+  Transition: {fileID: 8300000, guid: b311db0ac9898a2448885f83f2eed923, type: 3}

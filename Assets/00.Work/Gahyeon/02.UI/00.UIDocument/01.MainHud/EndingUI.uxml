@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/00.Work/Gahyeon/02.UI/01.StyleSheet/EndingUI.uss?fileID=7433441132597879392&amp;guid=3dfe6c051b3cc2e41a3e5093cdd0b14c&amp;type=3#EndingUI" />
+    <Style src="project://database/Assets/00.Work/Gahyeon/02.UI/01.StyleSheet/PasueMenuUI.uss?fileID=7433441132597879392&amp;guid=95f83807ed1e3ed41b8be373c8218946&amp;type=3#PasueMenuUI" />
+    <ui:VisualElement name="Container" picking-mode="Ignore" class="container hide" style="background-color: rgba(156, 61, 84, 0.75);">
+        <ui:Label tabindex="-1" text="끝" parse-escape-sequences="true" display-tooltip-when-elided="true" name="EndingLabel" style="-unity-text-align: middle-center; flex-grow: 3; -unity-font-definition: url(&quot;project://database/Assets/00.Work/Gahyeon/03.Font/Ycomputer%20SDF.asset?fileID=11400000&amp;guid=c66b3a91d0cb04a44a06b9cf7c1b6dd4&amp;type=2#Ycomputer SDF&quot;); font-size: 128px; color: rgb(49, 11, 11);" />
+        <ui:Button text="Button" parse-escape-sequences="true" display-tooltip-when-elided="true" name="QuitButton" class="button" />
+    </ui:VisualElement>
+</ui:UXML>

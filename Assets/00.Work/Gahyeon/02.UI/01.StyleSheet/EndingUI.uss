@@ -1,0 +1,10 @@
+.container {
+    flex-grow: 1;
+    opacity: 1;
+    background-color: rgba(49, 11, 11, 0.9);
+}
+
+.container.hide {
+    background-color: rgba(0, 0, 0, 0);
+    opacity: 0;
+}

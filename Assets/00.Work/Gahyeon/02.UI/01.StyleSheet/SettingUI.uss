@@ -1,0 +1,100 @@
+.label.title {
+    -unity-font-definition: url("project://database/Assets/00.Work/Gahyeon/03.Font/Ycomputer%20SDF.asset?fileID=11400000&guid=c66b3a91d0cb04a44a06b9cf7c1b6dd4&type=2#Ycomputer SDF");
+    font-size: 64px;
+    -unity-text-align: middle-center;
+}
+
+.label {
+    color: rgb(238, 183, 107);
+}
+
+.button {
+    width: 10%;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    background-color: rgb(156, 61, 84);
+    color: rgb(238, 183, 107);
+    font-size: 24px;
+    -unity-font-definition: url("project://database/Assets/00.Work/Gahyeon/03.Font/DOSIyagiBoldface.asset?fileID=11400000&guid=00ab4d28c2e99e643a8af7890c86e192&type=2#DOSIyagiBoldface");
+    transition-timing-function: ease-out-back;
+    transition-duration: 0.5s;
+    height: 90%;
+    margin-right: 1%;
+    margin-left: 1%;
+}
+
+.button:hover {
+    color: rgb(49, 11, 11);
+    background-color: rgb(238, 183, 107);
+    height: 100%;
+    font-size: 32px;
+    width: 12%;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.sound-slider {
+    -unity-font-definition: url("project://database/Assets/00.Work/Gahyeon/03.Font/DOSIyagiBoldface.asset?fileID=11400000&guid=00ab4d28c2e99e643a8af7890c86e192&type=2#DOSIyagiBoldface");
+    font-size: 32px;
+    color: rgb(226, 112, 58);
+}
+
+.sound-slider:focus:enabled {
+    color: rgb(238, 183, 107);
+}
+
+.sound-slider .unity-base-slider__tracker {
+    background-color: rgb(226, 112, 58);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
+
+.sound-slider .unity-base-slider__dragger {
+    border-top-width: 2.5px;
+    border-right-width: 2.5px;
+    border-bottom-width: 2.5px;
+    border-left-width: 2.5px;
+    background-color: rgb(238, 183, 107);
+    width: 25px;
+    height: 25px;
+    border-left-color: rgb(26, 26, 29);
+    border-right-color: rgb(26, 26, 29);
+    border-top-color: rgb(26, 26, 29);
+    border-bottom-color: rgb(26, 26, 29);
+}
+
+.label-container {
+    flex-grow: 1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.container {
+    flex-grow: 1;
+    background-color: rgb(49, 11, 11);
+    padding-top: 5%;
+    padding-right: 10%;
+    padding-bottom: 5%;
+    padding-left: 10%;
+    transition-timing-function: ease-out-cubic;
+    transition-duration: 1s;
+    left: 0;
+    scale: 1 1;
+}
+
+.container.hide {
+    left: -100%;
+}
+
+.controller-container {
+    flex-grow: 1;
+    flex-basis: 50%;
+    padding-right: 25px;
+    padding-left: 25px;
+    justify-content: flex-start;
+}
